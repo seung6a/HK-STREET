@@ -879,3 +879,13 @@ video {
     transform: scale(0.95);
   }
 }
+
+@media (hover: none) and (pointer: coarse){
+  body{
+    cursor: auto;
+  }
+
+  .custom-cursor{
+    display: none;
+  }
+}
